@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Donna Amoreca Store · Moda feminina na Vila Cardia, Bauru</title>
+<meta name="description" content="Roupas, sapatos, bolsas e acessórios na Rua Marcondes Salgado, Vila Cardia, Bauru. Viu uma peça? Pergunte no WhatsApp.">
+<meta name="theme-color" content="#0d1226">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{
+ --noite:#0d1226;--noite2:#161d38;--vitrine:#b8301a;--vivo:#e0442a;--salmao:#f4b3a2;
+ --cortina:#e8dfd2;--papel:#f8f4ee;--tinta:#16151b;--cinza:#5b5652;--linha:rgba(22,21,27,.16);
+ --serif:"Noto Serif Display",Georgia,serif;--sans:"Geist",system-ui,sans-serif;
+ --borda:clamp(20px,5vw,72px);--sec:clamp(72px,11vw,148px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.55;color:var(--tinta);background:var(--papel)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--vivo);outline-offset:3px}
+.wrap{padding-inline:var(--borda);max-width:1440px;margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+em{font-style:italic}
+.rot{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.pic{overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+
+/* botões: retângulo de etiqueta, cantos retos */
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font:600 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;border:1.5px solid currentColor}
+.bt-cheio{background:var(--vivo);border-color:var(--vivo);color:#fff}
+.bt-cheio:hover{background:#c93a22;border-color:#c93a22}
+.bt-claro{color:#fff}
+.bt-claro:hover{background:#fff;color:var(--noite)}
+.bt svg{width:18px;height:18px;flex:none}
+
+/* barra */
+.barra{position:sticky;top:0;z-index:20;background:var(--noite);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.marca{text-decoration:none;display:flex;align-items:baseline;gap:10px}
+.marca b{font:italic 500 25px/1 var(--serif)}
+.marca span{font-size:10px;font-weight:600;letter-spacing:.42em;color:var(--salmao)}
+.barra nav{display:none;gap:30px}
+.barra nav a{font-size:14px;text-decoration:none;color:rgba(255,255,255,.78)}
+.barra nav a:hover,.barra nav a[aria-current]{color:#fff}
+.barra .bt{min-height:42px;padding:0 16px;font-size:14px}
+
+/* topo */
+.topo{background:var(--noite);color:#fff;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo-foto{position:relative;aspect-ratio:770/700;max-height:62vh;width:100%}
+.topo-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.topo-txt{padding:36px var(--borda) 56px;display:flex;flex-direction:column;justify-content:center}
+.topo-txt .rot{color:var(--salmao)}
+.topo h1{font-size:clamp(46px,12.4vw,104px);margin:18px 0 22px;font-weight:400}
+.topo h1 em{color:var(--vivo);font-weight:400}
+.topo-txt p{max-width:30em;color:rgba(255,255,255,.8);font-size:18px}
+.topo-bts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.selo{position:absolute;left:var(--borda);bottom:16px;background:var(--papel);color:var(--tinta);padding:14px 18px 14px 34px;font-size:14px;line-height:1.25;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.selo::before{content:"";position:absolute;left:12px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--noite)}
+.selo strong{display:block;font:500 22px/1 var(--serif)}
+
+/* fatos */
+.fatos{background:var(--cortina);padding:64px 0 54px}
+.fatos ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px}
+.fatos li{border-top:1px solid var(--linha);padding-top:14px}
+.fatos b{display:block;font:400 clamp(40px,9vw,64px)/1 var(--serif);margin-bottom:8px}
+.fatos span{font-size:15px;color:var(--cinza)}
+
+/* cabeçalho de seção */
+.cab{display:grid;gap:18px;margin-bottom:clamp(40px,6vw,72px)}
+.cab h2{font-size:clamp(40px,8.4vw,84px)}
+.cab p{max-width:34em;color:var(--cinza)}
+.cab .rot{color:var(--vitrine)}
+
+/* vitrine com etiquetas */
+.vitrine{padding:var(--sec) 0}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 14px}
+.peca{min-width:0;display:flex;flex-direction:column}
+.peca .pic{aspect-ratio:3/4;background:var(--cortina)}
+.peca.larga{grid-column:1/-1}
+.peca.larga .pic{aspect-ratio:4/5}
+.peca.deitada .pic{aspect-ratio:900/760}
+.etq{position:relative;margin:-26px 10px 0 10px;background:#fff;padding:22px 16px 16px;border-top:3px solid var(--vitrine);box-shadow:0 8px 24px rgba(13,18,38,.08);flex:1;display:flex;flex-direction:column}
+.etq::before{content:"";position:absolute;top:10px;right:14px;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--cinza)}
+.etq .n{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--vitrine)}
+.etq h3{font-size:clamp(22px,5.6vw,30px);margin:6px 0 8px}
+.etq p{font-size:15px;line-height:1.45;color:var(--cinza);flex:1}
+.etq a{margin-top:14px;align-self:flex-start;font-weight:600;font-size:15px;text-decoration:none;color:var(--vitrine);border-bottom:1.5px solid currentColor;padding:12px 0 2px}
+.etq a:hover{color:var(--noite)}
+.peca:hover .pic img{transform:scale(1.025);transition:transform .6s var(--ease-out)}
+.pergunta{grid-column:1/-1;background:var(--noite);color:#fff;padding:34px 24px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.pergunta h3{font-size:clamp(30px,7vw,46px)}
+.pergunta p{color:rgba(255,255,255,.78)}
+.pergunta .bt{align-self:flex-start}
+
+/* frase */
+.frase{background:var(--vitrine);color:#fff;padding:var(--sec) 0}
+.frase p{font:400 clamp(34px,7.4vw,76px)/1.1 var(--serif);max-width:15em}
+.frase small{display:block;margin-top:28px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffd9cf}
+
+/* a loja */
+.loja{background:var(--noite);color:#fff;padding:var(--sec) 0}
+.loja-g{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+.loja .pic{aspect-ratio:1050/1400}
+.loja h2{font-size:clamp(40px,8.4vw,80px)}
+.loja h2 em{color:var(--salmao)}
+.loja .rot{color:var(--salmao)}
+.loja-txt>p{color:rgba(255,255,255,.8);margin:22px 0 30px;max-width:32em}
+.lista{list-style:none;border-top:1px solid rgba(255,255,255,.16)}
+.lista li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.lista li span{font-family:var(--serif);font-style:italic;color:var(--salmao);font-size:19px}
+.lista li b{font-weight:500}
+.loja .bt{margin-top:32px}
+
+/* galeria */
+.galeria{padding:var(--sec) 0}
+.mosaico{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mosaico .pic:first-child{grid-row:span 2}
+.mosaico .pic{aspect-ratio:3/4}
+.mosaico .pic:first-child{aspect-ratio:auto;height:100%}
+
+/* depoimentos */
+.depo{background:var(--cortina);padding:var(--sec) 0}
+.depo-l{display:grid;gap:18px}
+.depo blockquote{background:var(--papel);padding:30px 24px 26px;position:relative;border-left:3px solid var(--vitrine)}
+.depo blockquote p{font:400 clamp(20px,4.6vw,24px)/1.38 var(--serif)}
+.depo cite{display:block;margin-top:18px;font-style:normal;font-size:14px;color:var(--cinza)}
+.depo cite b{color:var(--tinta);font-weight:600}
+
+/* pedido (kit) */
+.pedido{background:var(--noite);color:#fff;padding:var(--sec) 0}
+.pedido .cab .rot{color:var(--salmao)}
+.pedido .cab p{color:rgba(255,255,255,.78)}
+.ped-g{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+form[data-pedido]{background:var(--papel);color:var(--tinta);padding:28px 20px;border-top:4px solid var(--vivo)}
+fieldset{border:0}
+legend{font:400 28px/1.1 var(--serif);margin-bottom:18px}
+.opcoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opcoes label{display:flex;align-items:center;padding:12px 14px;border:1.5px solid var(--linha);background:#fff;font-weight:500;font-size:15px}
+.opcoes label::before{content:"";width:14px;height:14px;border:1.5px solid var(--cinza);margin-right:10px;flex:none}
+.opcoes label:has(input[type=checkbox]:checked){background:var(--noite);border-color:var(--noite);color:#fff}
+.opcoes label:has(input[type=checkbox]:checked)::before{background:var(--vivo);border-color:var(--vivo)}
+.opcoes label:has(:focus-visible){outline:2px solid var(--vivo);outline-offset:2px}
+form[data-pedido]>label{display:block;font-weight:600;font-size:14px;margin:22px 0 8px}
+form[data-pedido] input[type=text]{border:1.5px solid var(--linha);padding:0 14px;font-family:inherit;background:#fff;color:var(--tinta)}
+[data-msg]{margin:20px 0;padding:16px;background:var(--cortina);font-size:15px;line-height:1.45}
+form .bt{width:100%}
+
+/* dúvidas */
+.duvidas{padding:var(--sec) 0}
+.duv-l{border-top:1px solid var(--linha);max-width:860px}
+.duv-l details{border-bottom:1px solid var(--linha)}
+.duv-l summary{font:400 clamp(21px,4.6vw,26px)/1.25 var(--serif);padding:18px 0}
+.duv-l summary::after{color:var(--vitrine)}
+.duv-l details p{padding:0 0 22px;color:var(--cinza);max-width:38em}
+
+/* onde fica */
+.onde{background:var(--vitrine);color:#fff;padding:var(--sec) 0 0}
+.onde .rot{color:#ffd9cf}
+.rua{font:400 clamp(52px,14vw,184px)/.92 var(--serif);letter-spacing:-.02em;margin:22px 0 30px}
+.rua em{display:block}
+.onde-g{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);padding-bottom:var(--sec)}
+.onde address{font-style:normal;font-size:18px;line-height:1.5}
+.horas{list-style:none;border-top:1px solid rgba(255,255,255,.3)}
+.horas li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.3);font-size:16px}
+.horas li.fecha{color:#ffd9cf}
+.onde .bt-claro{margin-top:26px}
+.rodape{background:var(--noite);color:rgba(255,255,255,.72);padding:40px 0 112px;font-size:14px}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.rodape b{font:italic 500 22px/1 var(--serif);color:#fff}
+
+/* botão fixo do celular */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);box-shadow:0 12px 30px rgba(13,18,38,.35)}
+.fixo.on{transform:none}
+
+@media (min-width:700px){
+ .fatos ul{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .depo-l{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .opcoes{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:901px){
+ .barra nav{display:flex}
+ .fixo{display:none}
+ .rodape{padding-bottom:40px}
+ .topo{grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:calc(100vh - 64px);max-height:900px}
+ .topo-txt{order:-1;padding:56px 40px 56px var(--borda)}
+ .topo h1{font-size:clamp(64px,7vw,108px)}
+ .topo-foto{aspect-ratio:auto;max-height:none;height:100%}
+ .selo{left:-28px;bottom:48px}
+ .grade{grid-template-columns:repeat(12,minmax(0,1fr));gap:64px 28px}
+ .peca.larga{grid-column:auto}
+ .w5{grid-column:span 5}.w4{grid-column:span 4}.w3{grid-column:span 3}.w7{grid-column:span 7}
+ .peca .pic,.peca.larga .pic{aspect-ratio:3/4}
+ .peca.desce{margin-top:90px}
+ .peca.deitada .pic{aspect-ratio:900/760}
+ .pergunta{grid-column:span 5;padding:48px 44px}
+ .loja-g{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:center}
+ .mosaico{grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:20px}
+ .mosaico .pic:first-child{grid-row:auto;aspect-ratio:470/1170;height:auto}
+ .mosaico .pic:nth-child(2){aspect-ratio:780/1067;align-self:end}
+ .mosaico .pic:nth-child(3){aspect-ratio:3/4;align-self:center}
+ .depo-l{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .depo blockquote:nth-child(even){margin-top:56px}
+ .ped-g{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start}
+ .ped-g .cab{margin-bottom:0;position:sticky;top:110px}
+ form[data-pedido]{padding:40px}
+ .onde-g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px}
+ .etq{margin:-34px 18px 0 18px;padding:24px 22px 20px}
+}
+@media (prefers-reduced-motion:reduce){.peca:hover .pic img{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="barra">
+ <div class="wrap">
+  <a class="marca" href="#topo" aria-label="Donna Amoreca Store, início"><b>Donna Amoreca</b><span>STORE</span></a>
+  <nav aria-label="Seções">
+   <a href="#vitrine">Vitrine</a><a href="#loja">A loja</a><a href="#pedido">Pedido</a><a href="#onde">Horário</a>
+  </nav>
+  <a class="bt bt-cheio" data-btn data-botao-topo href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20da%20Donna%20Amoreca." target="_blank" rel="noopener">WhatsApp</a>
+ </div>
+</header>
+
+<main id="topo">
+<section class="topo">
+ <div class="topo-foto">
+  <img src="img/r-vitrine.jpg" width="770" height="700" alt="Vitrine da Donna Amoreca com manequins de cardigã vermelho, calça vermelha e jaqueta clara" fetchpriority="high">
+  <div class="selo" data-abre="4"><strong>Nota 5</strong>75 avaliações no Google</div>
+ </div>
+ <div class="topo-txt">
+  <p class="rot" data-abre="0">Moda feminina · Vila Cardia, Bauru</p>
+  <h1 data-abre="1">Entra pra provar, sai <em>produzida.</em></h1>
+  <p data-abre="2">Roupa, sapato, bolsa e acessório pra renovar o guarda-roupa ou montar aquela produção especial. Viu uma peça aqui? Pergunte no WhatsApp se tem o seu número.</p>
+  <div class="topo-bts" data-cta-topo data-abre="3">
+   <a class="bt bt-cheio" data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20da%20Donna%20Amoreca." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>Chamar no WhatsApp</a>
+   <a class="bt bt-claro" data-btn href="#vitrine">Ver a vitrine</a>
+  </div>
+ </div>
+</section>
+
+<section class="fatos" aria-label="Em resumo">
+ <ul class="wrap">
+  <li><b>5,0</b><span>nota no Google</span></li>
+  <li><b>75</b><span>avaliações de clientes</span></li>
+  <li><b>10h</b><span>abre de segunda a sábado</span></li>
+  <li><b>Sala 05</b><span>Rua Marcondes Salgado</span></li>
+ </ul>
+</section>
+
+<section class="vitrine" id="vitrine">
+ <div class="wrap">
+  <div class="cab">
+   <p class="rot">Na arara e na prateleira</p>
+   <h2>O que tem <em>na loja</em></h2>
+   <p>Algumas peças que já passaram pela vitrine. O estoque muda, então chame no WhatsApp e pergunte pelo seu número antes de passar lá.</p>
+  </div>
+  <div class="grade">
+   <article class="peca larga w5" data-entra="foto">
+    <div class="pic"><img src="img/r-bota-caramelo.jpg" width="1200" height="1400" loading="lazy" alt="Par de botas cano curto caramelo com zíper lateral e tachas"></div>
+    <div class="etq"><span class="n">N.º 01 · Botas</span><h3>Bota tratorada caramelo</h3><p>Cano curto com zíper e tachinhas, pra usar com jeans, legging ou vestido.</p><a data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20bota%20caramelo.%20Qual%20o%20valor%20e%20quais%20tamanhos%20tem%3F" target="_blank" rel="noopener">Pedir esta</a></div>
+   </article>
+   <article class="peca w4 desce" data-entra="foto">
+    <div class="pic"><img src="img/r-cardiga.jpg" width="760" height="900" loading="lazy" alt="Cardigã vermelho sobre blusa preta e saia longa preta"></div>
+    <div class="etq"><span class="n">N.º 02 · Terceira peça</span><h3>Cardigã vermelho</h3><p>O mesmo da vitrine: por cima do pretinho, muda o look inteiro.</p><a data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20cardigan%20vermelho.%20Qual%20o%20valor%20e%20quais%20tamanhos%20tem%3F" target="_blank" rel="noopener">Pedir este</a></div>
+   </article>
+   <article class="peca w3" data-entra="foto">
+    <div class="pic"><img src="img/r-vestido.jpg" width="530" height="970" loading="lazy" alt="Vestido longo estampado com flores e tucanos"></div>
+    <div class="etq"><span class="n">N.º 03 · Vestidos</span><h3>Vestido longo estampado</h3><p>Pro calor, pro passeio de fim de semana e pra viagem.</p><a data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20vestido%20longo%20estampado.%20Qual%20o%20valor%20e%20quais%20tamanhos%20tem%3F" target="_blank" rel="noopener">Pedir este</a></div>
+   </article>
+   <article class="peca w3" data-entra="foto">
+    <div class="pic"><img src="img/r-look-rosa.jpg" width="520" height="1040" loading="lazy" alt="Blusa rosa ombro a ombro com short-saia bege e mule"></div>
+    <div class="etq"><span class="n">N.º 04 · Look do dia</span><h3>Blusa rosa e short-saia</h3><p>Ombro a ombro com short-saia: o look pronto pro dia todo.</p><a data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20look%20de%20blusa%20rosa%20e%20short-saia.%20Qual%20o%20valor%20e%20quais%20tamanhos%20tem%3F" target="_blank" rel="noopener">Pedir este</a></div>
+   </article>
+   <article class="peca w4" data-entra="foto">
+    <div class="pic"><img src="img/r-bota-salto.jpg" width="828" height="1000" loading="lazy" alt="Bota preta de salto bloco com cano de tricô"></div>
+    <div class="etq"><span class="n">N.º 05 · Botas</span><h3>Bota preta de salto</h3><p>Salto bloco e cano de tricô, pra meia-calça ou calça justa.</p><a data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20bota%20preta%20de%20salto.%20Qual%20o%20valor%20e%20quais%20tamanhos%20tem%3F" target="_blank" rel="noopener">Pedir esta</a></div>
+   </article>
+   <article class="peca larga w5 desce" data-entra="foto">
+    <div class="pic"><img src="img/r-camiseta.jpg" width="820" height="1067" loading="lazy" alt="Camiseta branca com estampa de borboleta no cabide"></div>
+    <div class="etq"><span class="n">N.º 06 · Camisetas</span><h3>Camiseta de borboleta</h3><p>Estampada, pro dia a dia com jeans, saia ou short.</p><a data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20camiseta%20de%20borboleta.%20Qual%20o%20valor%20e%20quais%20tamanhos%20tem%3F" target="_blank" rel="noopener">Pedir esta</a></div>
+   </article>
+   <article class="peca larga deitada w7" data-entra="foto">
+    <div class="pic"><img src="img/r-calcados.jpg" width="900" height="760" loading="lazy" alt="Prateleira com sandálias, tênis, bolsas e cintos"></div>
+    <div class="etq"><span class="n">N.º 07 · Calçados e bolsas</span><h3>Tênis, sandália, bolsa e cinto</h3><p>Pra fechar o look sem sair da loja: o sapato e a bolsa que combinam com a roupa.</p><a data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20sapatos%20e%20bolsas.%20Quais%20modelos%20tem%20agora%3F" target="_blank" rel="noopener">Perguntar os modelos</a></div>
+   </article>
+   <div class="pergunta" data-entra="sobe">
+    <p class="rot" style="color:var(--salmao)">Não achou aqui?</p>
+    <h3>Manda a foto da peça que você quer.</h3>
+    <p>A loja tem mais coisa do que cabe numa página. Conta o que procura e o seu número.</p>
+    <a class="bt bt-cheio" data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20e%20queria%20ver%20o%20que%20tem%20de%20novo%20na%20loja." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="frase">
+ <div class="wrap">
+  <p data-palavras>Roupa bonita, sapato pra combinar e um cafezinho enquanto você prova.</p>
+  <small>Donna Amoreca Store · Bauru</small>
+ </div>
+</section>
+
+<section class="loja" id="loja">
+ <div class="wrap loja-g">
+  <div data-entra="foto"><div class="pic"><img src="img/r-fachada.jpg" width="1050" height="1400" loading="lazy" alt="Fachada da Donna Amoreca Store com a placa preta e a vitrine acesa"></div></div>
+  <div class="loja-txt">
+   <p class="rot">A loja</p>
+   <h2>Procure a placa preta <em>com a lua.</em></h2>
+   <p>Fica na Rua Marcondes Salgado, na Vila Cardia, sala 05. Dá pra provar com calma, montar o look do sapato à bolsa e ainda tomar um café.</p>
+   <ul class="lista">
+    <li><span>i.</span><b>Roupa pro dia a dia e pra ocasião especial</b></li>
+    <li><span>ii.</span><b>Botas, tênis, sandálias e sapatilhas</b></li>
+    <li><span>iii.</span><b>Bolsas, cintos e acessórios</b></li>
+    <li><span>iv.</span><b>Atendimento da Vi, que ajuda a montar o look</b></li>
+   </ul>
+   <a class="bt bt-claro" data-btn href="https://maps.google.com/?cid=5151861484387573866" target="_blank" rel="noopener">Abrir no mapa</a>
+  </div>
+ </div>
+</section>
+
+<section class="galeria" aria-labelledby="g-t">
+ <div class="wrap">
+  <div class="cab">
+   <p class="rot">Lá dentro</p>
+   <h2 id="g-t">Arara cheia, <em>tudo no lugar</em></h2>
+  </div>
+  <div class="mosaico" data-entra="foto">
+   <div class="pic"><img src="img/r-araras.jpg" width="470" height="1170" loading="lazy" alt="Arara com vestidos e blusas coloridos"></div>
+   <div class="pic"><img src="img/r-salao.jpg" width="780" height="1067" loading="lazy" alt="Salão da loja com araras, balcão e lustre"></div>
+   <div class="pic"><img src="img/r-dobrados.jpg" width="400" height="1000" loading="lazy" alt="Nichos com blusas e calças dobradas por cor"></div>
+  </div>
+ </div>
+</section>
+
+<section class="depo" aria-labelledby="d-t">
+ <div class="wrap">
+  <div class="cab">
+   <p class="rot">Quem passou por lá</p>
+   <h2 id="d-t">Nota 5 em <em>75 avaliações</em></h2>
+  </div>
+  <div class="depo-l">
+   <blockquote data-entra="sobe"><p>“Atendimento fantástico, repleto de inspirações para renovar o guarda roupa ou montar aquela produção especial, adorei as marcas que trabalha, muita qualidade com preço justo.”</p><cite><b>Alan S.</b> no Google</cite></blockquote>
+   <blockquote><p>“Conheci a loja esse ano. Amei o atendimento, a Vi é super simpática e atenciosa, as roupas bonitas e de qualidade. Com certeza voltarei mtas vezes”</p><cite><b>Rubiana C.</b> no Google</cite></blockquote>
+   <blockquote><p>“Primeiro de tudo é a loja mais cheirosa e organizada que já vi<br>A dona é uma pessoa maravilhosa incrível<br>As roupas são de altíssima qualidade<br>Bolsas , sapatos e acessórios lindos<br>Resumindo eu super recomendo e indico de olhos fechados<br>Vem<br>Pra Dona  Amoreca”</p><cite><b>Patrícia P.</b> no Google</cite></blockquote>
+   <blockquote><p>“A Dona dessa loja é maravilhosa, atendimento único e acolhedor, as roupas e sapatos são de muita qualidade, com direito até de um cafezinho, humm! passa lá ou mande uma msg vai entender oque estou falando.”</p><cite><b>Alan J.</b> no Google</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="pedido" id="pedido">
+ <div class="wrap ped-g">
+  <div class="cab">
+   <p class="rot">Monte o seu pedido</p>
+   <h2>Marque o que procura, <em>a mensagem sai pronta.</em></h2>
+   <p>Escolha o tipo de peça, conte o seu número ou a ocasião e mande no WhatsApp da loja.</p>
+  </div>
+  <form data-pedido="5514988324807" data-oi="Oi, Donna Amoreca! Vim pelo site e quero" data-verbo="ver" data-vazio="tirar uma dúvida" data-fim="Tem no meu tamanho? Qual o valor?">
+   <fieldset><legend>O que você procura?</legend>
+    <div class="opcoes">
+     <label><input type="checkbox" value="botas" checked>Botas</label>
+     <label><input type="checkbox" value="vestidos">Vestidos</label>
+     <label><input type="checkbox" value="blusas">Blusas</label>
+     <label><input type="checkbox" value="camisetas">Camisetas</label>
+     <label><input type="checkbox" value="cardigãs">Cardigãs</label>
+     <label><input type="checkbox" value="tênis e sandálias">Tênis e sandálias</label>
+     <label><input type="checkbox" value="bolsas e cintos">Bolsas e cintos</label>
+    </div>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Seu número, cor ou a ocasião">
+   <p data-msg aria-live="polite">Oi, Donna Amoreca! Vim pelo site e quero ver botas. Tem no meu tamanho? Qual o valor?</p>
+   <a class="bt bt-cheio" data-btn data-envia href="https://wa.me/5514988324807" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duvidas" aria-labelledby="q-t">
+ <div class="wrap">
+  <div class="cab">
+   <p class="rot">Dúvidas</p>
+   <h2 id="q-t">Antes de <em>passar lá</em></h2>
+  </div>
+  <div class="duv-l">
+   <details><summary>Como faço pra pedir uma peça?</summary><p>Toque em "Pedir esta" na peça que gostou, ou monte o pedido logo acima. A mensagem abre pronta no WhatsApp da loja, (14) 98832-4807.</p></details>
+   <details><summary>Quanto custa?</summary><p>Os valores mudam conforme a peça e a coleção. Pergunte no WhatsApp que a loja passa na conversa.</p></details>
+   <details><summary>Tem o meu número?</summary><p>Mande a foto da peça e o seu número no WhatsApp e pergunte.</p></details>
+   <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+   <details><summary>Qual o horário?</summary><p>Segunda a sexta, das 10h às 18h. Sábado, das 10h às 16h. Domingo a loja não abre.</p></details>
+   <details><summary>Onde fica?</summary><p>Rua Marcondes Salgado, 17-71, sala 05, Vila Cardia, Bauru (SP). Procure a placa preta com a lua.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="onde" id="onde">
+ <div class="wrap">
+  <p class="rot">Onde fica</p>
+  <p class="rua" aria-hidden="true">Marcondes <em>Salgado</em></p>
+  <div class="onde-g">
+   <div>
+    <address>Rua Marcondes Salgado, 17-71, sala 05<br>Vila Cardia, Bauru (SP), 17013-904</address>
+    <a class="bt bt-claro" data-btn href="https://maps.google.com/?cid=5151861484387573866" target="_blank" rel="noopener">Como chegar</a>
+   </div>
+   <ul class="horas" aria-label="Horário">
+    <li><span>Segunda a sexta</span><span>10h às 18h</span></li>
+    <li><span>Sábado</span><span>10h às 16h</span></li>
+    <li class="fecha"><span>Domingo</span><span>Fechado</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="rodape">
+ <div class="wrap">
+  <b>Donna Amoreca Store</b>
+  <span>Moda feminina em Bauru · WhatsApp (14) 98832-4807</span>
+ </div>
+</footer>
+
+<a class="bt bt-cheio fixo" data-btn href="https://wa.me/5514988324807?text=Oi!%20Vim%20pelo%20site%20da%20Donna%20Amoreca." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+
+<script>
+(function(){var f=document.querySelector('.fixo');if(!f)return;function v(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',v,{passive:true});v()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
